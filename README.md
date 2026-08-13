@@ -1,3 +1,5 @@
+
+
 # Simulasi Kredit
 Aplikasi Simulasi Kredit dengan perhitungan suku bunga flat, efektif dan anuitas.
 
@@ -20,7 +22,7 @@ Aplikasi ini telah diuji dan berjalan pada sekumpulan teknologi pustaka (library
 
 - PHP v.7.2.19
 - Bootstrap v.4.4.1
-- jQuery v.3.4.1
+- jQuery v.3.5.1
 - jQuery Validation v.1.19.1
 - NumeralJS v.2.0.6
 
@@ -35,4 +37,4 @@ Aplikasi ini telah diuji dan berjalan pada sekumpulan teknologi pustaka (library
 - [3] https://www.simulasikredit.com/cara-menghitung-bunga-anuitas/
 - [4] https://api.jquery.com/
 - [5] https://getbootstrap.com/docs/4.4/getting-started/introduction/
-- [6] http://numeraljs.com/ 
+- [6] http://numeraljs.com/
